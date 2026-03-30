@@ -1,0 +1,38 @@
+.bg-primary {
+  background-color: #4f46e5;
+}
+
+.bg-secondary {
+  background-color: #1e1b4b;
+}
+
+/* The Backdrop Fade */
+.modal-backdrop {
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+.modal-backdrop.active {
+  opacity: 1;
+}
+
+/* The Panel Slide */
+.modal-panel {
+  transform: translateX(100%);
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.modal-panel.active {
+  transform: translateX(0);
+}
+
+.hide-scrollbar {
+  /* For Firefox */
+  scrollbar-width: none;
+
+  /* For Internet Explorer/Edge */
+  -ms-overflow-style: none;
+}
+
+/* For Chrome, Safari and Opera */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}

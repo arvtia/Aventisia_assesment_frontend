@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 // REMOVED 'type' keyword from the main imports so they actually run
 import { motion, AnimatePresence } from "motion/react";
 import type { Variants } from "motion/react";

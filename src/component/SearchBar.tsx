@@ -1,4 +1,4 @@
-import React from "react";
+
 import { PlusIcon, MagnifyingGlass } from "@phosphor-icons/react";
 
 interface SearchBarProps {

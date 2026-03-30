@@ -16,7 +16,6 @@ export const Card: React.FC<CardProps> = ({
   name,
   vectorStore,
   description,
-  llmModel,
   date,
   onDelete,
 }) => {
